@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <title>Esri Leaflet</title>
+
+    <link rel="stylesheet" href="main.css">
+
+    <link rel="stylesheet" href="https://js.arcgis.com/4.23/esri/themes/light/main.css">
+    <script src="https://js.arcgis.com/4.23/"></script>
+
+    <!-- Load JQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    <script src="map.js"></script>
+    <!-- <script src="perspective.js"></script> -->
+
+  </head>
+
+  <body>
+    <div id="container">
+      <div id="viewDiv"></div>
+    
+      <div id="details"></div>
+  
+      <div id="modal">
+        <div class="title">
+          <h2>
+            View Cruise Destinations
+            <h4> 
+              Filter Destinations by Cruise Line
+            </h4>
+          </h2>
+        </div>
+        <div class="yellowbar"></div>
+        <ul id="cruises"></ul>
+        <div class="subtitle">
+          <h3>
+            CARNIVAL PORTS OF CALL
+          </h3>
+        </div>
+        <ul id="locations"></ul>
+      </div>
+    </div>
+    
+    
+  </body>
+
+</html>
